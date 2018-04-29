@@ -1,0 +1,1 @@
+dies ist mein Tagebuch, das den Verlauf von meinem Progress beschreiben sollte. Da dieses Tagebuch nur zur Orientierung benutzt wird, werde ich keinerlei Korrekturlesen durchführen. Ich entschuldige mich bei allen, die von meinen grammatischen Fehlern beleidigt werden (Ironie)
