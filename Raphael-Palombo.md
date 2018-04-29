@@ -1,4 +1,4 @@
-Hier ist Raphael Palombo. Dies ist mein Tagebuch, das meine Sicht auf unser Projekt wiederspiegelt. Dies dient der  Dokumentation unseres Projektes. Als wöchentliche Arbeitszeit pro Person sind 4 Stunden Arbeitsaufwand. bei einem wöchentlichen Meeting mit den Gruppenmitgliedern werden Probleme angesprochen und der weitere Verlauf des Projektes geplant. Wichtige Entscheidungen werden durch Absprache mit Professor Krings getroffen.
+Hier ist Raphael Palombo. Dies ist mein Tagebuch, das meine Sicht auf unser Projekt wiederspiegelt. Dies dient der  Dokumentation unseres Projektes. Als wöchentliche Arbeitszeit pro Person sind 4 Stunden Arbeitsaufwand. Bei einem wöchentlichen Meeting mit den Gruppenmitgliedern werden Probleme angesprochen und der weitere Verlauf des Projektes geplant. Wichtige Entscheidungen werden durch Absprache mit Professor Krings getroffen.
 
 ##  10.04.2018 
 
