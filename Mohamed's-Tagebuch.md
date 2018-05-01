@@ -12,8 +12,22 @@ Unsere eigene Kryptowährung "Niedercoin" zu kreieren mit der Entwicklungsumgebu
 
 Zu diesem Zeitpunkt kannte ich mich nicht mit Kryptowährungen aus und kannte nur den berühmten Bitcoin aus den Medien. 
 
-Für die erste Woche entschieden wir uns erst mal zu recherchieren, was genau eine Kryptowährung ist, wie sie entsteht, welche Technologien stecken dahinter und wie sollte unser erste Ansatz sein.  
+Für die erste Woche entschieden wir uns erst mal zu recherchieren, was genau eine Kryptowährung ist, wie sie entsteht, welche Technologien stecken dahinter und wie sollte unser erste Ansatz sein.
 
+
+### [17.04.2018](17.04.2018)  
+Das erste Teammeeting handelte über die Informationen die wir gesammelt haben die uns dazu befähigt haben über das Thema und den weiteren Verlauf des Projekts zu diskutieren. 
+
+Dabei wurde über die unterschiedlichen Blockchains Web3j, BlockchainJ und Maven diskutiert. 
+Außerdem haben wir uns dazu entschieden am besten über GitHub zu kommunizieren und dort unsere Fortschritte hochzuladen und zu vergleichen. 
+
+
+### [24.04.2018](24.04.2018)
+
+Meeting mit Herr Krings. Nach Absprache hatten wir heraus gefunden das wir das Projekt zu erst falsch angegangen sind.
+Wir hatten die Aufgabenstellung so verstanden dass wir eine bestehende Blockchain verwenden sollen um unser Coin zu erzeugen. Dies war nicht der Fall. Nach Absprache einigten wir uns dafür unsere eigene Blockchain zu schreiben und darauf basierend den Coin zu erzeugen.   
+
+  
 
 
 
