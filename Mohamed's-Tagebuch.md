@@ -27,6 +27,12 @@ Außerdem haben wir uns dazu entschieden am besten über GitHub zu kommunizieren
 Meeting mit Herr Krings. Nach Absprache hatten wir heraus gefunden das wir das Projekt zu erst falsch angegangen sind.
 Wir hatten die Aufgabenstellung so verstanden dass wir eine bestehende Blockchain verwenden sollen um unser Coin zu erzeugen. Dies war nicht der Fall. Nach Absprache einigten wir uns dafür unsere eigene Blockchain zu schreiben und darauf basierend den Coin zu erzeugen.   
 
+### [29.04.2018](29.04.2018)
+
+Bisher hatte ich das Problem die Connection zu GitHub zu erzeugen. 
+
+Das Fetchen der vorhandenen Projekt Dateien funktionieren, doch falls ich Änderungen von dem Quellcode hochladen möchte erfolgt dies leider nur Lokal und wird nicht online auf GitHub geupdate. 
+
   
 
 
