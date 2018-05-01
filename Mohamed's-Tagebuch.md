@@ -1,4 +1,4 @@
-Mein Name ist Mohamed die viel zu Lange Fassung von Mo. 
+Mein Name ist Mohamed die viel zu lange Fassung von Mo. 
 
 Dies ist mein Tagebuch, das meine Eindrücke auf unser Projekt "Niedercoin" zum Modul Verteilte Anwendungen wiederspiegelt.
 
