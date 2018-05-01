@@ -6,7 +6,7 @@ Dieses Tagebuch ist die Basis unserer Projektdokumentation. Unsere wöchentliche
 
 Unser Ansprechpartner ist Herr Krings und steht gerne bei Rückfragen bereit. 
 
-[10.04.2018](10.04.2018)
+### [10.04.2018](10.04.2018)
 An diesem Tag wurden die Gruppen in der Vorlesung zusammen gestellt und wir haben unser Thema Kryptowährung erhalten. 
 Unsere eigene Kryptowährung "Niedercoin" zu kreieren mit der Entwicklungsumgebung Java. Diese soll eine Transaktion, einen Wallet enthalten. 
 
