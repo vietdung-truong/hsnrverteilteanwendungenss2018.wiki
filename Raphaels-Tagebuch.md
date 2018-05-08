@@ -18,6 +18,10 @@ Bei einem Termin mit Professor Krings haben wir unsere Ergebnisse vorgetragen. W
 
 Seit dem letzen Treffen mich viel mit Maven beschäftigt, um das Tool besser kennen zu lernen. Ich habe mir hierfür eine Viedeoreihe auf der Onlinelearningplattform Lynda angeschaut. zusätzlich habe ich Maven in unser Projekt eingebunden.
 
+### 08.05.2018
+
+Ich sollte mir unsere Dokumentation zu dem Projekt anschauen. Hierzu habe ich ein Projekthandbuch und eine Liste mit unseren Funktionalen- und Nichtfunktionalenanforderungen erstellt. in dem Projekthandbuch habe ich Informationen zu den Projektbeteiligten, unseren Zielen, Nichtzielen und technischen Hilfsmitteln erfasst. Zusätzlich habe ich mir das zweite Tutorial der "noobchain" durchgelesen. 
+
  
 
 
