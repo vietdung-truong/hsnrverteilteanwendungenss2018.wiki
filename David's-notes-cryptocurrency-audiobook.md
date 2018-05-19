@@ -7,3 +7,8 @@ giga hashers
 mining companies.
 transaction fee
 reward. Stress caused by proof of mining
+https://www.investopedia.com/terms/c/consensus-mechanism-cryptocurrency.asp
+7 transactions a second. 4000 per ten minutes. 4000 transactions in a block. 1Mb per block.In a new update signature taken away making it posible to save more transactions.
+storage capability
+signing the transaction with the private key.
+new transaction need to be picked up 
