@@ -17,3 +17,10 @@ How is a cryptocurrency created. Decentralized creteds rules creates currency
 max 21 mil
 premining
 private keys to access wallets
+
+problems in the future:
+
+blockchain forks - soft fork. Generate enough demand of the new coin
+concensus. Opensource
+mesh networks
+currently the blockchain is 200 GB in 2017 and + 1MB per minute
