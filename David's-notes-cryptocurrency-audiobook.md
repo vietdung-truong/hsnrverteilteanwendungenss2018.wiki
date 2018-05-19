@@ -14,3 +14,6 @@ signing the transaction with the private key.
 new transaction need to be picked up 
 merkelroot
 How is a cryptocurrency created. Decentralized creteds rules creates currency
+max 21 mil
+premining
+private keys to access wallets
