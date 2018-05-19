@@ -6,4 +6,4 @@ there are 2 block chains at 1 point, until another chain is further developed. r
 giga hashers
 mining companies.
 transaction fee
-reward
+reward. Stress caused by proof of mining
