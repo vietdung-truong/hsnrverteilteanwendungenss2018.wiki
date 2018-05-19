@@ -12,3 +12,5 @@ https://www.investopedia.com/terms/c/consensus-mechanism-cryptocurrency.asp
 storage capability
 signing the transaction with the private key.
 new transaction need to be picked up 
+merkelroot
+How is a cryptocurrency created. Decentralized creteds rules creates currency
