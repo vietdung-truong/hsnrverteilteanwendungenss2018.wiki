@@ -39,4 +39,26 @@ concensus. Opensource
 
 mesh networks
 
-currently the blockchain is 200 GB in 2017 and + 1MB per minute
+currently the blockchain is 200 GB in 2017 and + 1MB per minute. Peer to Peer
+
+Privacy
+
+beware for scam regarding high return. ICO
+
+Bitcoin subbreddit
+lost private keys
+
+Etherium is considered to be 2nd generation blockchain.
+
+not be decentralized as it should be.
+
+Coins in mixer
+
+payment channels
+
+automic swaps
+htlc
+compounding
+
+http://dogecoin.com/
+
