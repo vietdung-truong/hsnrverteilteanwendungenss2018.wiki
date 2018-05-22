@@ -22,6 +22,13 @@ Seit dem letzen Treffen mich viel mit Maven beschäftigt, um das Tool besser ken
 
 Ich sollte mir unsere Dokumentation zu dem Projekt anschauen. Hierzu habe ich ein Projekthandbuch und eine Liste mit unseren Funktionalen- und Nichtfunktionalenanforderungen erstellt. in dem Projekthandbuch habe ich Informationen zu den Projektbeteiligten, unseren Zielen, Nichtzielen und technischen Hilfsmitteln erfasst. Zusätzlich habe ich mir das zweite Tutorial der "noobchain" durchgelesen. 
 
+### 15.05.2018
+
+Mit Mohamed habe ich eine Präsentation zum Zwischenstand unseres Projektes erstellt. Zusätzlich habe ich ein Projektplan für unser Projekt entwickelt.
+
+### 22.05.2018
+
+Ich habe mit unserer technischen Dokumentation angefangen, die auf dem Arc42 Template basiert. Ich bin bis zum 5. Punkt fortgeschritten. Für unsere Benutzeroberfläche habe ich den Swingdesigner in Eclipse getestet. Dieser funktioniert allerdings nur schlecht, weshalb ich zukünftig Netbeans für die Gestaltung von Benutzeroberflächen verwenden werde.
  
 
 
