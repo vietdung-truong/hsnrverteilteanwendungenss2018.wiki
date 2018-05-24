@@ -15,3 +15,4 @@ Es ist gerade der 29.04.2018, ungefähr zweiundeinhalb Wochen nach dem Start uns
 **12.05.2018** - habe endlich geschafft, den Fehler irgendwie zu beheben, ganz schick ist es aber nicht. Wir hatten in dieser Woche den Vortrag und haben unser Projekt vorgestellt. Wir sollen uns an die Informationen von dem Prof und der anderen Gruppe aufpassen. Stichworte: AWS, dezentralisiert, Peer2peer blockchain.
 
 **22.05.2018** - wir haben unsere Kenntnisse von Blockchain abgeglichen und neue Aufgabe verteilt. Weiterhinwechseln wir zum Netbeans, also muss ich Fehlerbehebung ganz von Anfang machen.
+UPDATE: habe versucht mit NETBeans zu arbeiten, kam aber nicht klar mit dem Interface, deswegen bin ich zurück zum Eclipse gegangen. Da benutze ich WindowBuilder.
