@@ -9,3 +9,9 @@ Es ist gerade der 29.04.2018, ungefähr zweiundeinhalb Wochen nach dem Start uns
 **24.04.2018**- Die Diskussion mit Herrn Krings hat uns sehr gut geholfen. Hätten wir ihn nicht gefragt, hätten wir mit unserem Projekt in eine ganz falsche Richtung gehen können.
 
 **29.04.2018** - Bin noch dabei, Noobchain zu implementieren und es zu verstehen.
+
+**06.05.2018** - bin fertig mit Noobchain Tutorial und bin für eine Woche weg. Überlasse die Präsentation den Jungs.
+
+**12.05.2018** - habe endlich geschafft, den Fehler irgendwie zu beheben, ganz schick ist es aber nicht. Wir hatten in dieser Woche den Vortrag und haben unser Projekt vorgestellt. Wir sollen uns an die Informationen von dem Prof und der anderen Gruppe aufpassen. Stichworte: AWS, dezentralisiert, Peer2peer blockchain.
+
+**22.05.2018** - wir haben unsere Kenntnisse von Blockchain abgeglichen und neue Aufgabe verteilt. Weiterhinwechseln wir zum Netbeans, also muss ich Fehlerbehebung ganz von Anfang machen.
