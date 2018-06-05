@@ -4,7 +4,8 @@ Es ist gerade der 29.04.2018, ungefähr zweiundeinhalb Wochen nach dem Start uns
 
 **10.04.2018**- Während der ersten Vorlesung haben wir uns entschieden, die erste Woche für Recherche zu benutzen. Jeder für sich sollte im Internet suchen und die Quellen dann in unsere Chat-Gruppe zu posten. Ich war die erste Woche leider von Donnerstag bis Sonntag nicht verfügbar, deswegen konnte ich nicht selbst recherchieren. Ich habe aber die meisten Links in der Gruppe gelesen.
 
-**17.04.2018**- da ich nicht verfügbar war, konnte ich keine neue Kenntnisse auf den Tisch bringen. Wir haben über bitcoinj, Web3j und Maven diskutiert. Ich habe weiterhin versucht, github einzurichten und dabei ein Issue für Herrn Krings zu erstellen, damit wir mit ihm die folgende Woche diskutieren konnten.
+**17.04.2018**- da ich nicht verfügbar war, konnte ich keine neue Kenntnisse auf den Tisch bringen. Wir haben über bitcoinj, Web3j und Maven diskutiert. Ich habe weiterhin versucht, github einzurichten und dabei ein Issue für Herrn 
+Krings zu erstellen, damit wir mit ihm die folgende Woche diskutieren konnten.
 
 **24.04.2018**- Die Diskussion mit Herrn Krings hat uns sehr gut geholfen. Hätten wir ihn nicht gefragt, hätten wir mit unserem Projekt in eine ganz falsche Richtung gehen können.
 
@@ -16,3 +17,5 @@ Es ist gerade der 29.04.2018, ungefähr zweiundeinhalb Wochen nach dem Start uns
 
 **22.05.2018** - wir haben unsere Kenntnisse von Blockchain abgeglichen und neue Aufgabe verteilt. Weiterhinwechseln wir zum Netbeans, also muss ich Fehlerbehebung ganz von Anfang machen.
 UPDATE: habe versucht mit NETBeans zu arbeiten, kam aber nicht klar mit dem Interface, deswegen bin ich zurück zum Eclipse gegangen. Da benutze ich WindowBuilder.
+
+**05.06.2018** - in den letzten 2 Wochen habe ich GUI und Peer2Peer Java-Projete recherchiert. Mit unserem Projekt bin ich nicht weitergekommen. Langsam fängt es an zu brennen und ich sollte Ergebnisse liefern.
