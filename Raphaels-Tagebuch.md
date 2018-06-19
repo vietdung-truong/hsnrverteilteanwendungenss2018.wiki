@@ -29,6 +29,20 @@ Mit Mohamed habe ich eine Präsentation zum Zwischenstand unseres Projektes erst
 ### 22.05.2018
 
 Ich habe mit unserer technischen Dokumentation angefangen, die auf dem Arc42 Template basiert. Ich bin bis zum 5. Punkt fortgeschritten. Für unsere Benutzeroberfläche habe ich den Swingdesigner in Eclipse getestet. Dieser funktioniert allerdings nur schlecht, weshalb ich zukünftig Netbeans für die Gestaltung von Benutzeroberflächen verwenden werde.
+
+### 29.05.2018
+
+Ich habe das Problem mit Swingdesigner in Eclipse gelöst. Ich konzentriere mich weiter auf das Arc- Template und bin bis zu dem 8. Punkt Fortgeschritten. David hat mich gebeten nach Lösungen für das Peer- to- Peer Problem zusuchen. bisher habe ich noch nichts vielversprechendes gefunden
+
+### 05.06.2018
+
+Das Arc Template ist fast fertiggestellt und ich brauch noch etwa eine Woche. 
+
+### 19.06.2018
+
+Das Arc Template ist bis auf das Glossar und Ergänzungen fertiggestellt. Ich versuche mich die Woche auf unsere "Power-Programming" Session vorzubereiten, die Dokumentation auf den aktuellen Stand zubringen und abzuschließen. Zusätzlich versuche ich einen Report zu programmieren.   
+
+ 
  
 
 
