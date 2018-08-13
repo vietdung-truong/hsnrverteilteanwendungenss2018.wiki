@@ -18,4 +18,4 @@ Krings zu erstellen, damit wir mit ihm die folgende Woche diskutieren konnten.
 **22.05.2018** - wir haben unsere Kenntnisse von Blockchain abgeglichen und neue Aufgabe verteilt. Weiterhinwechseln wir zum Netbeans, also muss ich Fehlerbehebung ganz von Anfang machen.
 UPDATE: habe versucht mit NETBeans zu arbeiten, kam aber nicht klar mit dem Interface, deswegen bin ich zurück zum Eclipse gegangen. Da benutze ich WindowBuilder.
 
-**05.06.2018** - in den letzten 2 Wochen habe ich GUI und Peer2Peer Java-Projekte recherchiert. Mit unserem Projekt bin ich nicht weitergekommen. Langsam fängt es an zu brennen und ich sollte Ergebnisse liefern.
+**05.06.2018** - in den letzten 2 Wochen habe ich GUI und Peer2Peer Java-Projekte recherchiert. Mit unserem Projekt bin ich nicht weitergekommen. Langsam wird es wichtig, richtige Ergebnisse zu bringen.
